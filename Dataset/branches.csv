@@ -1,0 +1,317 @@
+branch_id,branch_name,region,state,city,branch_tier,opening_date,area_sqft,monthly_opex_inr,manager_tenure_yrs
+BR0001,Bengaluru - Urban 01,South,Karnataka,Bengaluru,Urban,2019-09-05,2002,1558014,1.6
+BR0002,Bengaluru - Urban 02,South,Karnataka,Bengaluru,Urban,2016-06-27,1834,1346871,2.0
+BR0003,Bengaluru - Metro 03,South,Karnataka,Bengaluru,Metro,2017-05-25,2791,2217432,10.0
+BR0004,Bengaluru - Metro 04,South,Karnataka,Bengaluru,Metro,2015-06-26,2177,2297350,1.2
+BR0005,Bengaluru - Urban 05,South,Karnataka,Bengaluru,Urban,2014-02-03,1750,1285603,11.7
+BR0006,Bengaluru - Urban 06,South,Karnataka,Bengaluru,Urban,2019-05-04,1684,1340841,5.9
+BR0007,Bengaluru - Metro 07,South,Karnataka,Bengaluru,Metro,2018-01-30,2661,2765394,11.6
+BR0008,Bengaluru - Metro 08,South,Karnataka,Bengaluru,Metro,2012-04-13,2194,2362618,2.7
+BR0009,Bengaluru - Metro 09,South,Karnataka,Bengaluru,Metro,2020-02-24,2190,2371756,5.5
+BR0010,Bengaluru - Urban 10,South,Karnataka,Bengaluru,Urban,2017-01-12,1483,1491249,10.1
+BR0011,Bengaluru - Urban 11,South,Karnataka,Bengaluru,Urban,2022-06-12,1859,1546400,2.1
+BR0012,Bengaluru - Metro 12,South,Karnataka,Bengaluru,Metro,2015-09-24,2525,2276327,8.1
+BR0013,Bengaluru - Urban 13,South,Karnataka,Bengaluru,Urban,2014-02-05,1672,1292668,2.1
+BR0014,Bengaluru - Metro 14,South,Karnataka,Bengaluru,Metro,2021-07-17,2175,2455625,7.0
+BR0015,Bengaluru - Urban 15,South,Karnataka,Bengaluru,Urban,2018-06-30,1958,1519486,4.0
+BR0016,Bengaluru - Metro 16,South,Karnataka,Bengaluru,Metro,2019-05-21,2326,2426505,5.2
+BR0017,Mysuru - Rural 01,South,Karnataka,Mysuru,Rural,2010-07-07,689,476846,3.9
+BR0018,Mysuru - Semi-Urban 02,South,Karnataka,Mysuru,Semi-Urban,2013-06-17,1123,815219,8.1
+BR0019,Mysuru - Semi-Urban 03,South,Karnataka,Mysuru,Semi-Urban,2016-03-06,1080,765146,1.5
+BR0020,Mysuru - Semi-Urban 04,South,Karnataka,Mysuru,Semi-Urban,2022-01-13,1287,754937,6.3
+BR0021,Mysuru - Urban 05,South,Karnataka,Mysuru,Urban,2017-05-09,1979,1383454,4.0
+BR0022,Mysuru - Semi-Urban 06,South,Karnataka,Mysuru,Semi-Urban,2020-04-18,896,661077,1.9
+BR0023,Chennai - Urban 01,South,Tamil Nadu,Chennai,Urban,2015-06-01,1555,1336468,11.6
+BR0024,Chennai - Urban 02,South,Tamil Nadu,Chennai,Urban,2023-06-08,1999,1243152,3.6
+BR0025,Chennai - Metro 03,South,Tamil Nadu,Chennai,Metro,2016-08-10,2815,1743987,4.0
+BR0026,Chennai - Metro 04,South,Tamil Nadu,Chennai,Metro,2023-05-07,2277,1818240,9.2
+BR0027,Chennai - Urban 05,South,Tamil Nadu,Chennai,Urban,2019-10-22,1805,1669098,8.0
+BR0028,Chennai - Metro 06,South,Tamil Nadu,Chennai,Metro,2016-05-22,2567,2258079,6.2
+BR0029,Chennai - Metro 07,South,Tamil Nadu,Chennai,Metro,2019-10-08,3048,1886166,2.5
+BR0030,Chennai - Urban 08,South,Tamil Nadu,Chennai,Urban,2012-02-20,1694,1168716,7.3
+BR0031,Chennai - Metro 09,South,Tamil Nadu,Chennai,Metro,2012-03-29,2119,2282767,1.5
+BR0032,Chennai - Metro 10,South,Tamil Nadu,Chennai,Metro,2024-03-04,3592,2309404,7.1
+BR0033,Chennai - Metro 11,South,Tamil Nadu,Chennai,Metro,2021-12-10,2195,2090345,5.5
+BR0034,Chennai - Metro 12,South,Tamil Nadu,Chennai,Metro,2013-12-12,2899,2241460,2.1
+BR0035,Chennai - Metro 13,South,Tamil Nadu,Chennai,Metro,2014-09-01,2317,2185801,8.9
+BR0036,Chennai - Urban 14,South,Tamil Nadu,Chennai,Urban,2011-08-10,2065,1316118,3.1
+BR0037,Chennai - Metro 15,South,Tamil Nadu,Chennai,Metro,2012-02-02,3298,1983153,9.8
+BR0038,Chennai - Metro 16,South,Tamil Nadu,Chennai,Metro,2018-03-16,2849,2301627,6.4
+BR0039,Chennai - Metro 17,South,Tamil Nadu,Chennai,Metro,2024-08-28,2667,2079884,5.5
+BR0040,Chennai - Urban 18,South,Tamil Nadu,Chennai,Urban,2023-11-03,1846,1665287,10.7
+BR0041,Coimbatore - Semi-Urban 01,South,Tamil Nadu,Coimbatore,Semi-Urban,2011-09-19,1435,821060,8.1
+BR0042,Coimbatore - Urban 02,South,Tamil Nadu,Coimbatore,Urban,2017-09-02,1915,1658007,3.5
+BR0043,Coimbatore - Semi-Urban 03,South,Tamil Nadu,Coimbatore,Semi-Urban,2024-01-05,1497,965471,2.3
+BR0044,Coimbatore - Urban 04,South,Tamil Nadu,Coimbatore,Urban,2013-07-25,2194,1214016,4.1
+BR0045,Coimbatore - Semi-Urban 05,South,Tamil Nadu,Coimbatore,Semi-Urban,2014-09-27,1199,784309,0.7
+BR0046,Coimbatore - Urban 06,South,Tamil Nadu,Coimbatore,Urban,2024-05-14,1824,1508181,1.9
+BR0047,Coimbatore - Urban 07,South,Tamil Nadu,Coimbatore,Urban,2023-09-18,1470,1252470,9.7
+BR0048,Kochi - Semi-Urban 01,South,Kerala,Kochi,Semi-Urban,2020-04-07,961,802940,1.9
+BR0049,Kochi - Rural 02,South,Kerala,Kochi,Rural,2011-03-13,760,504148,8.1
+BR0050,Kochi - Rural 03,South,Kerala,Kochi,Rural,2015-11-17,781,412419,0.8
+BR0051,Kochi - Semi-Urban 04,South,Kerala,Kochi,Semi-Urban,2012-03-11,1004,808687,5.3
+BR0052,Kochi - Rural 05,South,Kerala,Kochi,Rural,2019-05-17,1025,403924,9.8
+BR0053,Kochi - Semi-Urban 06,South,Kerala,Kochi,Semi-Urban,2019-05-19,1256,915761,10.0
+BR0054,Kochi - Semi-Urban 07,South,Kerala,Kochi,Semi-Urban,2021-08-08,813,784384,7.5
+BR0055,Kochi - Rural 08,South,Kerala,Kochi,Rural,2021-02-20,736,402649,8.0
+BR0056,Thiruvananthapuram - Rural 01,South,Kerala,Thiruvananthapuram,Rural,2018-12-01,623,564979,3.2
+BR0057,Thiruvananthapuram - Semi-Urban 02,South,Kerala,Thiruvananthapuram,Semi-Urban,2022-06-07,1722,687529,7.3
+BR0058,Thiruvananthapuram - Urban 03,South,Kerala,Thiruvananthapuram,Urban,2022-01-27,2266,1234208,2.2
+BR0059,Thiruvananthapuram - Rural 04,South,Kerala,Thiruvananthapuram,Rural,2018-11-07,754,442773,1.8
+BR0060,Thiruvananthapuram - Urban 05,South,Kerala,Thiruvananthapuram,Urban,2012-06-12,1728,1439004,1.1
+BR0061,Thiruvananthapuram - Semi-Urban 06,South,Kerala,Thiruvananthapuram,Semi-Urban,2017-08-18,1227,833768,6.3
+BR0062,Hyderabad - Urban 01,South,Telangana,Hyderabad,Urban,2020-01-24,1605,1453171,2.6
+BR0063,Hyderabad - Metro 02,South,Telangana,Hyderabad,Metro,2013-05-16,3090,2301863,1.1
+BR0064,Hyderabad - Metro 03,South,Telangana,Hyderabad,Metro,2013-09-08,2597,1906323,10.1
+BR0065,Hyderabad - Metro 04,South,Telangana,Hyderabad,Metro,2015-12-23,1845,2444843,10.9
+BR0066,Hyderabad - Urban 05,South,Telangana,Hyderabad,Urban,2023-09-04,1672,1444304,7.9
+BR0067,Hyderabad - Urban 06,South,Telangana,Hyderabad,Urban,2020-12-04,1731,1425630,10.4
+BR0068,Hyderabad - Metro 07,South,Telangana,Hyderabad,Metro,2011-12-28,2411,2246599,3.6
+BR0069,Hyderabad - Metro 08,South,Telangana,Hyderabad,Metro,2016-05-30,2622,2656020,4.7
+BR0070,Hyderabad - Metro 09,South,Telangana,Hyderabad,Metro,2017-01-24,2376,2183810,8.4
+BR0071,Hyderabad - Metro 10,South,Telangana,Hyderabad,Metro,2021-09-20,2718,2657330,4.3
+BR0072,Hyderabad - Metro 11,South,Telangana,Hyderabad,Metro,2024-01-11,3153,2315894,9.8
+BR0073,Hyderabad - Metro 12,South,Telangana,Hyderabad,Metro,2021-04-30,2238,2461250,2.8
+BR0074,Hyderabad - Metro 13,South,Telangana,Hyderabad,Metro,2019-05-11,2428,2509209,1.6
+BR0075,Hyderabad - Urban 14,South,Telangana,Hyderabad,Urban,2018-08-03,1375,1388751,11.5
+BR0076,Hyderabad - Urban 15,South,Telangana,Hyderabad,Urban,2011-04-02,2208,1507105,9.6
+BR0077,Hyderabad - Urban 16,South,Telangana,Hyderabad,Urban,2011-05-02,1471,1287248,7.6
+BR0078,Vijayawada - Urban 01,South,Andhra Pradesh,Vijayawada,Urban,2013-09-30,2111,1502271,5.9
+BR0079,Vijayawada - Semi-Urban 02,South,Andhra Pradesh,Vijayawada,Semi-Urban,2020-10-04,1274,955156,7.4
+BR0080,Vijayawada - Rural 03,South,Andhra Pradesh,Vijayawada,Rural,2021-04-18,870,364593,1.5
+BR0081,Vijayawada - Semi-Urban 04,South,Andhra Pradesh,Vijayawada,Semi-Urban,2020-10-10,1097,878121,4.3
+BR0082,Vijayawada - Rural 05,South,Andhra Pradesh,Vijayawada,Rural,2016-03-10,828,464598,4.7
+BR0083,Vijayawada - Semi-Urban 06,South,Andhra Pradesh,Vijayawada,Semi-Urban,2014-08-18,1269,895983,5.5
+BR0084,Mangaluru - Semi-Urban 01,South,Karnataka,Mangaluru,Semi-Urban,2012-05-01,1466,728615,11.3
+BR0085,Mangaluru - Semi-Urban 02,South,Karnataka,Mangaluru,Semi-Urban,2019-01-22,1202,927580,8.8
+BR0086,Mangaluru - Rural 03,South,Karnataka,Mangaluru,Rural,2017-02-01,866,575693,7.8
+BR0087,Mangaluru - Urban 04,South,Karnataka,Mangaluru,Urban,2017-01-26,1676,1418123,5.7
+BR0088,Mangaluru - Rural 05,South,Karnataka,Mangaluru,Rural,2018-09-12,649,363530,5.6
+BR0089,Madurai - Semi-Urban 01,South,Tamil Nadu,Madurai,Semi-Urban,2017-08-15,1249,664374,12.0
+BR0090,Madurai - Rural 02,South,Tamil Nadu,Madurai,Rural,2023-07-31,743,474806,1.7
+BR0091,Madurai - Rural 03,South,Tamil Nadu,Madurai,Rural,2010-05-10,816,491047,10.8
+BR0092,Madurai - Urban 04,South,Tamil Nadu,Madurai,Urban,2019-11-04,1609,1369825,9.4
+BR0093,Madurai - Urban 05,South,Tamil Nadu,Madurai,Urban,2010-03-20,1940,1355339,0.6
+BR0094,Mumbai - Metro 01,West,Maharashtra,Mumbai,Metro,2023-06-19,1752,1857731,3.2
+BR0095,Mumbai - Urban 02,West,Maharashtra,Mumbai,Urban,2013-08-15,2002,1352139,9.4
+BR0096,Mumbai - Metro 03,West,Maharashtra,Mumbai,Metro,2010-11-06,2997,2181747,1.9
+BR0097,Mumbai - Metro 04,West,Maharashtra,Mumbai,Metro,2017-12-25,2534,1978926,2.3
+BR0098,Mumbai - Urban 05,West,Maharashtra,Mumbai,Urban,2021-01-07,1560,1339853,8.7
+BR0099,Mumbai - Urban 06,West,Maharashtra,Mumbai,Urban,2021-01-29,1906,1225188,1.0
+BR0100,Mumbai - Urban 07,West,Maharashtra,Mumbai,Urban,2019-01-16,1305,1555953,1.6
+BR0101,Mumbai - Metro 08,West,Maharashtra,Mumbai,Metro,2015-07-26,2254,2312963,7.8
+BR0102,Mumbai - Metro 09,West,Maharashtra,Mumbai,Metro,2024-06-28,2635,2548654,4.0
+BR0103,Mumbai - Metro 10,West,Maharashtra,Mumbai,Metro,2017-12-12,2375,2494252,2.2
+BR0104,Mumbai - Metro 11,West,Maharashtra,Mumbai,Metro,2020-05-06,2630,2715067,1.9
+BR0105,Mumbai - Metro 12,West,Maharashtra,Mumbai,Metro,2024-01-06,2903,1976745,7.5
+BR0106,Mumbai - Metro 13,West,Maharashtra,Mumbai,Metro,2014-02-10,2617,1979990,3.0
+BR0107,Mumbai - Metro 14,West,Maharashtra,Mumbai,Metro,2018-11-23,2327,2122597,6.0
+BR0108,Mumbai - Metro 15,West,Maharashtra,Mumbai,Metro,2014-09-09,2139,2291795,8.6
+BR0109,Mumbai - Metro 16,West,Maharashtra,Mumbai,Metro,2018-09-06,2732,2110435,6.8
+BR0110,Mumbai - Metro 17,West,Maharashtra,Mumbai,Metro,2019-08-25,2502,2885785,6.4
+BR0111,Mumbai - Urban 18,West,Maharashtra,Mumbai,Urban,2018-04-03,1956,1390460,6.5
+BR0112,Mumbai - Urban 19,West,Maharashtra,Mumbai,Urban,2023-02-08,1916,1256941,6.2
+BR0113,Mumbai - Metro 20,West,Maharashtra,Mumbai,Metro,2010-10-30,2906,2296764,3.7
+BR0114,Mumbai - Metro 21,West,Maharashtra,Mumbai,Metro,2011-01-25,2384,2446984,9.0
+BR0115,Mumbai - Metro 22,West,Maharashtra,Mumbai,Metro,2016-06-16,1939,2560059,2.3
+BR0116,Mumbai - Metro 23,West,Maharashtra,Mumbai,Metro,2022-03-25,1936,1417364,11.5
+BR0117,Mumbai - Urban 24,West,Maharashtra,Mumbai,Urban,2016-08-24,1648,1478133,8.6
+BR0118,Pune - Metro 01,West,Maharashtra,Pune,Metro,2021-06-01,2537,2177269,2.9
+BR0119,Pune - Metro 02,West,Maharashtra,Pune,Metro,2016-11-25,2241,2437023,11.9
+BR0120,Pune - Metro 03,West,Maharashtra,Pune,Metro,2012-06-03,2167,2552647,2.1
+BR0121,Pune - Metro 04,West,Maharashtra,Pune,Metro,2022-06-18,3045,2234712,5.5
+BR0122,Pune - Metro 05,West,Maharashtra,Pune,Metro,2015-10-21,2364,1951543,10.9
+BR0123,Pune - Metro 06,West,Maharashtra,Pune,Metro,2019-05-07,2739,2057764,7.2
+BR0124,Pune - Metro 07,West,Maharashtra,Pune,Metro,2013-06-11,2205,1754772,10.2
+BR0125,Pune - Metro 08,West,Maharashtra,Pune,Metro,2018-03-23,2404,2157975,1.2
+BR0126,Pune - Metro 09,West,Maharashtra,Pune,Metro,2019-08-07,2765,2374943,10.2
+BR0127,Pune - Metro 10,West,Maharashtra,Pune,Metro,2017-11-09,3263,2177007,11.0
+BR0128,Pune - Metro 11,West,Maharashtra,Pune,Metro,2021-05-13,2112,1871459,6.2
+BR0129,Pune - Metro 12,West,Maharashtra,Pune,Metro,2017-08-23,2473,2288253,7.8
+BR0130,Nashik - Urban 01,West,Maharashtra,Nashik,Urban,2011-07-21,2043,1524221,0.8
+BR0131,Nashik - Rural 02,West,Maharashtra,Nashik,Rural,2020-03-19,822,371801,0.6
+BR0132,Nashik - Urban 03,West,Maharashtra,Nashik,Urban,2016-08-17,1557,1431893,11.8
+BR0133,Nashik - Semi-Urban 04,West,Maharashtra,Nashik,Semi-Urban,2022-12-30,1154,834891,8.8
+BR0134,Nashik - Rural 05,West,Maharashtra,Nashik,Rural,2017-01-22,764,392104,1.8
+BR0135,Ahmedabad - Semi-Urban 01,West,Gujarat,Ahmedabad,Semi-Urban,2021-12-18,1049,822603,11.7
+BR0136,Ahmedabad - Semi-Urban 02,West,Gujarat,Ahmedabad,Semi-Urban,2016-07-04,1244,974844,9.1
+BR0137,Ahmedabad - Urban 03,West,Gujarat,Ahmedabad,Urban,2010-01-26,1454,1328834,6.1
+BR0138,Ahmedabad - Semi-Urban 04,West,Gujarat,Ahmedabad,Semi-Urban,2011-10-31,1243,629603,5.2
+BR0139,Ahmedabad - Semi-Urban 05,West,Gujarat,Ahmedabad,Semi-Urban,2019-08-11,1087,738884,11.1
+BR0140,Ahmedabad - Semi-Urban 06,West,Gujarat,Ahmedabad,Semi-Urban,2011-04-04,1280,638182,1.1
+BR0141,Ahmedabad - Urban 07,West,Gujarat,Ahmedabad,Urban,2023-10-10,1415,1474982,10.5
+BR0142,Ahmedabad - Semi-Urban 08,West,Gujarat,Ahmedabad,Semi-Urban,2019-12-26,1328,823197,3.2
+BR0143,Ahmedabad - Semi-Urban 09,West,Gujarat,Ahmedabad,Semi-Urban,2013-06-15,1205,825815,8.3
+BR0144,Ahmedabad - Urban 10,West,Gujarat,Ahmedabad,Urban,2022-09-08,1655,1330844,8.2
+BR0145,Ahmedabad - Urban 11,West,Gujarat,Ahmedabad,Urban,2016-02-20,2234,1828287,3.9
+BR0146,Ahmedabad - Urban 12,West,Gujarat,Ahmedabad,Urban,2022-08-11,1716,1351914,10.7
+BR0147,Surat - Urban 01,West,Gujarat,Surat,Urban,2020-01-17,1941,1148939,9.8
+BR0148,Surat - Semi-Urban 02,West,Gujarat,Surat,Semi-Urban,2011-04-03,1230,767616,2.1
+BR0149,Surat - Urban 03,West,Gujarat,Surat,Urban,2012-10-05,1456,1109247,5.0
+BR0150,Surat - Semi-Urban 04,West,Gujarat,Surat,Semi-Urban,2024-09-30,1532,783279,4.7
+BR0151,Surat - Urban 05,West,Gujarat,Surat,Urban,2015-03-10,1886,1254000,7.8
+BR0152,Surat - Urban 06,West,Gujarat,Surat,Urban,2012-12-26,1712,1115750,9.1
+BR0153,Surat - Urban 07,West,Gujarat,Surat,Urban,2024-06-30,1777,1113450,4.2
+BR0154,Vadodara - Rural 01,West,Gujarat,Vadodara,Rural,2014-03-17,737,311503,7.3
+BR0155,Vadodara - Semi-Urban 02,West,Gujarat,Vadodara,Semi-Urban,2010-05-16,962,880237,2.3
+BR0156,Vadodara - Rural 03,West,Gujarat,Vadodara,Rural,2014-06-05,846,472690,9.6
+BR0157,Vadodara - Semi-Urban 04,West,Gujarat,Vadodara,Semi-Urban,2019-05-22,1312,920165,8.3
+BR0158,Vadodara - Rural 05,West,Gujarat,Vadodara,Rural,2016-06-25,739,426487,2.6
+BR0159,Panaji - Semi-Urban 01,West,Goa,Panaji,Semi-Urban,2014-09-22,1117,759221,6.4
+BR0160,Panaji - Semi-Urban 02,West,Goa,Panaji,Semi-Urban,2011-07-05,1371,583829,1.7
+BR0161,Panaji - Urban 03,West,Goa,Panaji,Urban,2010-10-04,1539,1246253,6.4
+BR0162,Nagpur - Semi-Urban 01,West,Maharashtra,Nagpur,Semi-Urban,2013-08-21,1155,701041,4.9
+BR0163,Nagpur - Urban 02,West,Maharashtra,Nagpur,Urban,2023-04-11,1554,1493836,5.0
+BR0164,Nagpur - Semi-Urban 03,West,Maharashtra,Nagpur,Semi-Urban,2020-04-28,1197,867359,10.4
+BR0165,Nagpur - Urban 04,West,Maharashtra,Nagpur,Urban,2011-08-23,1471,1137335,5.5
+BR0166,Nagpur - Semi-Urban 05,West,Maharashtra,Nagpur,Semi-Urban,2017-07-07,1015,790766,4.2
+BR0167,New Delhi - Metro 01,North,Delhi,New Delhi,Metro,2023-07-08,2153,2585751,4.3
+BR0168,New Delhi - Urban 02,North,Delhi,New Delhi,Urban,2017-02-04,1492,1211917,8.7
+BR0169,New Delhi - Metro 03,North,Delhi,New Delhi,Metro,2018-12-04,2429,2273429,0.6
+BR0170,New Delhi - Metro 04,North,Delhi,New Delhi,Metro,2010-09-13,2802,1772353,7.6
+BR0171,New Delhi - Metro 05,North,Delhi,New Delhi,Metro,2011-04-25,2117,1709003,0.6
+BR0172,New Delhi - Urban 06,North,Delhi,New Delhi,Urban,2018-06-01,2285,1486737,9.4
+BR0173,New Delhi - Urban 07,North,Delhi,New Delhi,Urban,2014-04-22,1719,1229468,7.4
+BR0174,New Delhi - Urban 08,North,Delhi,New Delhi,Urban,2013-10-05,2106,1245297,4.2
+BR0175,New Delhi - Urban 09,North,Delhi,New Delhi,Urban,2011-09-03,2137,1506742,4.2
+BR0176,New Delhi - Metro 10,North,Delhi,New Delhi,Metro,2018-11-18,2627,1729126,0.7
+BR0177,New Delhi - Metro 11,North,Delhi,New Delhi,Metro,2019-09-30,3130,2656454,4.1
+BR0178,New Delhi - Urban 12,North,Delhi,New Delhi,Urban,2020-09-20,2164,1402024,2.2
+BR0179,New Delhi - Metro 13,North,Delhi,New Delhi,Metro,2010-11-22,2522,1856099,0.5
+BR0180,New Delhi - Metro 14,North,Delhi,New Delhi,Metro,2012-07-22,3174,2436072,2.0
+BR0181,New Delhi - Urban 15,North,Delhi,New Delhi,Urban,2011-05-07,1745,1218152,3.6
+BR0182,New Delhi - Metro 16,North,Delhi,New Delhi,Metro,2023-01-07,2031,2334962,8.1
+BR0183,New Delhi - Urban 17,North,Delhi,New Delhi,Urban,2012-10-21,2068,1577949,10.5
+BR0184,New Delhi - Metro 18,North,Delhi,New Delhi,Metro,2010-04-09,2183,1913903,5.1
+BR0185,New Delhi - Metro 19,North,Delhi,New Delhi,Metro,2017-11-16,2912,2165091,11.8
+BR0186,New Delhi - Metro 20,North,Delhi,New Delhi,Metro,2020-09-24,2581,2146650,9.7
+BR0187,New Delhi - Metro 21,North,Delhi,New Delhi,Metro,2016-04-30,2264,2282223,5.0
+BR0188,New Delhi - Metro 22,North,Delhi,New Delhi,Metro,2016-01-12,2602,1899190,2.6
+BR0189,Gurugram - Urban 01,North,Haryana,Gurugram,Urban,2023-08-08,1885,1204770,5.9
+BR0190,Gurugram - Semi-Urban 02,North,Haryana,Gurugram,Semi-Urban,2022-09-13,1205,802968,6.4
+BR0191,Gurugram - Semi-Urban 03,North,Haryana,Gurugram,Semi-Urban,2019-08-26,1271,949898,1.7
+BR0192,Gurugram - Rural 04,North,Haryana,Gurugram,Rural,2020-10-23,709,401705,1.6
+BR0193,Gurugram - Urban 05,North,Haryana,Gurugram,Urban,2016-05-16,1709,1720050,4.8
+BR0194,Gurugram - Semi-Urban 06,North,Haryana,Gurugram,Semi-Urban,2020-12-29,1183,812581,4.2
+BR0195,Gurugram - Semi-Urban 07,North,Haryana,Gurugram,Semi-Urban,2018-06-13,1072,893023,11.3
+BR0196,Gurugram - Semi-Urban 08,North,Haryana,Gurugram,Semi-Urban,2018-08-04,1363,802984,5.0
+BR0197,Gurugram - Urban 09,North,Haryana,Gurugram,Urban,2014-11-30,1914,1074589,11.5
+BR0198,Faridabad - Urban 01,North,Haryana,Faridabad,Urban,2012-05-29,1410,1390186,10.6
+BR0199,Faridabad - Urban 02,North,Haryana,Faridabad,Urban,2017-01-25,1437,1331633,5.9
+BR0200,Faridabad - Urban 03,North,Haryana,Faridabad,Urban,2012-12-27,1875,1230673,11.5
+BR0201,Faridabad - Semi-Urban 04,North,Haryana,Faridabad,Semi-Urban,2019-12-16,847,798817,3.9
+BR0202,Faridabad - Semi-Urban 05,North,Haryana,Faridabad,Semi-Urban,2017-04-29,1194,821653,11.8
+BR0203,Ludhiana - Rural 01,North,Punjab,Ludhiana,Rural,2015-04-01,668,465601,4.0
+BR0204,Ludhiana - Semi-Urban 02,North,Punjab,Ludhiana,Semi-Urban,2024-02-03,749,636416,7.6
+BR0205,Ludhiana - Semi-Urban 03,North,Punjab,Ludhiana,Semi-Urban,2017-09-14,1206,770072,10.3
+BR0206,Ludhiana - Semi-Urban 04,North,Punjab,Ludhiana,Semi-Urban,2012-06-11,1044,845972,4.8
+BR0207,Ludhiana - Semi-Urban 05,North,Punjab,Ludhiana,Semi-Urban,2011-08-23,1173,952474,11.3
+BR0208,Ludhiana - Urban 06,North,Punjab,Ludhiana,Urban,2021-03-28,1739,1185461,3.5
+BR0209,Amritsar - Rural 01,North,Punjab,Amritsar,Rural,2019-02-18,847,480001,3.3
+BR0210,Amritsar - Semi-Urban 02,North,Punjab,Amritsar,Semi-Urban,2012-08-27,1408,937884,6.6
+BR0211,Amritsar - Urban 03,North,Punjab,Amritsar,Urban,2014-12-04,1714,1254343,10.7
+BR0212,Amritsar - Semi-Urban 04,North,Punjab,Amritsar,Semi-Urban,2013-08-14,1170,980688,6.6
+BR0213,Amritsar - Semi-Urban 05,North,Punjab,Amritsar,Semi-Urban,2022-03-16,1213,800577,11.5
+BR0214,Lucknow - Urban 01,North,Uttar Pradesh,Lucknow,Urban,2016-06-04,2244,1452016,6.9
+BR0215,Lucknow - Urban 02,North,Uttar Pradesh,Lucknow,Urban,2012-06-06,2053,1545482,11.0
+BR0216,Lucknow - Urban 03,North,Uttar Pradesh,Lucknow,Urban,2013-09-29,1932,1601651,5.1
+BR0217,Lucknow - Urban 04,North,Uttar Pradesh,Lucknow,Urban,2019-10-07,1008,1464324,9.0
+BR0218,Lucknow - Urban 05,North,Uttar Pradesh,Lucknow,Urban,2012-10-08,1921,1480224,4.4
+BR0219,Lucknow - Urban 06,North,Uttar Pradesh,Lucknow,Urban,2023-10-11,1669,1776810,9.1
+BR0220,Lucknow - Semi-Urban 07,North,Uttar Pradesh,Lucknow,Semi-Urban,2015-01-23,1491,812578,5.5
+BR0221,Lucknow - Semi-Urban 08,North,Uttar Pradesh,Lucknow,Semi-Urban,2021-02-23,954,775440,1.2
+BR0222,Noida - Semi-Urban 01,North,Uttar Pradesh,Noida,Semi-Urban,2010-01-13,1206,772851,7.8
+BR0223,Noida - Semi-Urban 02,North,Uttar Pradesh,Noida,Semi-Urban,2012-04-07,1020,700007,5.8
+BR0224,Noida - Semi-Urban 03,North,Uttar Pradesh,Noida,Semi-Urban,2023-08-19,944,842606,11.4
+BR0225,Noida - Semi-Urban 04,North,Uttar Pradesh,Noida,Semi-Urban,2018-03-21,1332,835941,1.0
+BR0226,Noida - Semi-Urban 05,North,Uttar Pradesh,Noida,Semi-Urban,2012-08-15,1259,770948,8.1
+BR0227,Noida - Semi-Urban 06,North,Uttar Pradesh,Noida,Semi-Urban,2015-05-05,1522,926221,5.1
+BR0228,Noida - Semi-Urban 07,North,Uttar Pradesh,Noida,Semi-Urban,2024-01-04,1338,811633,10.9
+BR0229,Jaipur - Urban 01,North,Rajasthan,Jaipur,Urban,2012-10-20,1603,1330368,5.6
+BR0230,Jaipur - Urban 02,North,Rajasthan,Jaipur,Urban,2019-07-27,1891,1512573,8.0
+BR0231,Jaipur - Semi-Urban 03,North,Rajasthan,Jaipur,Semi-Urban,2014-07-06,977,938461,9.4
+BR0232,Jaipur - Semi-Urban 04,North,Rajasthan,Jaipur,Semi-Urban,2010-04-17,1011,701979,2.0
+BR0233,Jaipur - Urban 05,North,Rajasthan,Jaipur,Urban,2021-04-28,1967,1457099,11.0
+BR0234,Jaipur - Urban 06,North,Rajasthan,Jaipur,Urban,2012-01-19,1966,1045863,11.5
+BR0235,Jaipur - Semi-Urban 07,North,Rajasthan,Jaipur,Semi-Urban,2021-01-08,1199,900371,11.7
+BR0236,Jaipur - Urban 08,North,Rajasthan,Jaipur,Urban,2013-10-09,1664,1481507,5.1
+BR0237,Jaipur - Semi-Urban 09,North,Rajasthan,Jaipur,Semi-Urban,2024-03-25,1099,877345,10.3
+BR0238,Jodhpur - Semi-Urban 01,North,Rajasthan,Jodhpur,Semi-Urban,2019-01-09,1375,867062,7.8
+BR0239,Jodhpur - Semi-Urban 02,North,Rajasthan,Jodhpur,Semi-Urban,2021-12-18,1103,852089,10.2
+BR0240,Jodhpur - Rural 03,North,Rajasthan,Jodhpur,Rural,2013-08-11,650,438980,9.3
+BR0241,Jodhpur - Semi-Urban 04,North,Rajasthan,Jodhpur,Semi-Urban,2019-04-05,1464,814384,3.8
+BR0242,Chandigarh - Urban 01,North,Punjab,Chandigarh,Urban,2016-09-30,1920,1374180,3.0
+BR0243,Chandigarh - Rural 02,North,Punjab,Chandigarh,Rural,2014-04-19,722,446746,4.4
+BR0244,Chandigarh - Semi-Urban 03,North,Punjab,Chandigarh,Semi-Urban,2022-09-22,1460,792573,9.4
+BR0245,Chandigarh - Urban 04,North,Punjab,Chandigarh,Urban,2011-09-15,1369,1246636,2.3
+BR0246,Chandigarh - Semi-Urban 05,North,Punjab,Chandigarh,Semi-Urban,2015-10-08,1705,743687,11.8
+BR0247,Kolkata - Metro 01,East,West Bengal,Kolkata,Metro,2023-11-16,2662,2216345,10.7
+BR0248,Kolkata - Metro 02,East,West Bengal,Kolkata,Metro,2012-01-16,1975,1792482,2.5
+BR0249,Kolkata - Metro 03,East,West Bengal,Kolkata,Metro,2017-06-27,2503,2409862,8.0
+BR0250,Kolkata - Urban 04,East,West Bengal,Kolkata,Urban,2018-03-01,2131,1665303,8.9
+BR0251,Kolkata - Urban 05,East,West Bengal,Kolkata,Urban,2014-09-27,2105,1503168,1.1
+BR0252,Kolkata - Metro 06,East,West Bengal,Kolkata,Metro,2014-09-15,2088,2384990,10.1
+BR0253,Kolkata - Urban 07,East,West Bengal,Kolkata,Urban,2023-11-06,2026,1649882,9.7
+BR0254,Kolkata - Metro 08,East,West Bengal,Kolkata,Metro,2016-02-28,2409,2226936,10.6
+BR0255,Kolkata - Metro 09,East,West Bengal,Kolkata,Metro,2014-10-26,2632,1939002,1.1
+BR0256,Kolkata - Metro 10,East,West Bengal,Kolkata,Metro,2012-04-09,2218,2137741,0.9
+BR0257,Kolkata - Metro 11,East,West Bengal,Kolkata,Metro,2021-01-15,2463,2135611,10.4
+BR0258,Kolkata - Urban 12,East,West Bengal,Kolkata,Urban,2022-03-03,1728,1284776,1.6
+BR0259,Kolkata - Metro 13,East,West Bengal,Kolkata,Metro,2018-01-25,2523,2209828,6.3
+BR0260,Kolkata - Urban 14,East,West Bengal,Kolkata,Urban,2020-11-28,2264,1010305,3.0
+BR0261,Kolkata - Metro 15,East,West Bengal,Kolkata,Metro,2019-08-04,2758,2324895,2.5
+BR0262,Kolkata - Metro 16,East,West Bengal,Kolkata,Metro,2021-02-10,2886,2248591,11.9
+BR0263,Howrah - Urban 01,East,West Bengal,Howrah,Urban,2024-08-08,1988,1418583,10.6
+BR0264,Howrah - Rural 02,East,West Bengal,Howrah,Rural,2019-08-31,505,373445,3.0
+BR0265,Howrah - Semi-Urban 03,East,West Bengal,Howrah,Semi-Urban,2023-12-30,928,705424,6.8
+BR0266,Howrah - Rural 04,East,West Bengal,Howrah,Rural,2014-04-11,1016,427765,1.1
+BR0267,Howrah - Semi-Urban 05,East,West Bengal,Howrah,Semi-Urban,2015-07-02,1178,704206,9.2
+BR0268,Bhubaneswar - Rural 01,East,Odisha,Bhubaneswar,Rural,2017-03-10,708,458025,3.6
+BR0269,Bhubaneswar - Semi-Urban 02,East,Odisha,Bhubaneswar,Semi-Urban,2012-05-27,1353,723179,1.3
+BR0270,Bhubaneswar - Urban 03,East,Odisha,Bhubaneswar,Urban,2014-08-27,1428,1346878,7.9
+BR0271,Bhubaneswar - Urban 04,East,Odisha,Bhubaneswar,Urban,2022-06-02,2213,1569261,11.3
+BR0272,Bhubaneswar - Urban 05,East,Odisha,Bhubaneswar,Urban,2023-03-01,2322,1729361,2.7
+BR0273,Bhubaneswar - Semi-Urban 06,East,Odisha,Bhubaneswar,Semi-Urban,2010-05-26,1009,673036,5.4
+BR0274,Patna - Urban 01,East,Bihar,Patna,Urban,2013-03-02,1772,1290705,4.2
+BR0275,Patna - Semi-Urban 02,East,Bihar,Patna,Semi-Urban,2013-08-12,1610,828561,7.5
+BR0276,Patna - Urban 03,East,Bihar,Patna,Urban,2010-10-26,1749,1280122,1.6
+BR0277,Patna - Urban 04,East,Bihar,Patna,Urban,2010-10-02,1192,1199179,10.3
+BR0278,Patna - Semi-Urban 05,East,Bihar,Patna,Semi-Urban,2011-09-15,1432,839454,12.0
+BR0279,Patna - Urban 06,East,Bihar,Patna,Urban,2013-02-07,1996,1303123,7.1
+BR0280,Patna - Rural 07,East,Bihar,Patna,Rural,2015-12-07,734,389370,6.2
+BR0281,Guwahati - Semi-Urban 01,East,Assam,Guwahati,Semi-Urban,2014-04-14,1215,831392,7.2
+BR0282,Guwahati - Urban 02,East,Assam,Guwahati,Urban,2024-05-09,1954,1503856,1.7
+BR0283,Guwahati - Rural 03,East,Assam,Guwahati,Rural,2010-06-17,1002,421327,5.5
+BR0284,Guwahati - Semi-Urban 04,East,Assam,Guwahati,Semi-Urban,2018-09-18,1125,626461,5.0
+BR0285,Guwahati - Semi-Urban 05,East,Assam,Guwahati,Semi-Urban,2014-01-03,1473,723496,8.1
+BR0286,Siliguri - Semi-Urban 01,East,West Bengal,Siliguri,Semi-Urban,2016-09-01,1086,874351,4.9
+BR0287,Siliguri - Urban 02,East,West Bengal,Siliguri,Urban,2014-07-09,2069,1416365,3.0
+BR0288,Siliguri - Semi-Urban 03,East,West Bengal,Siliguri,Semi-Urban,2012-06-15,1191,788912,10.0
+BR0289,Siliguri - Rural 04,East,West Bengal,Siliguri,Rural,2012-09-06,871,532996,11.4
+BR0290,Indore - Urban 01,Central,Madhya Pradesh,Indore,Urban,2018-10-31,1900,1295235,0.6
+BR0291,Indore - Urban 02,Central,Madhya Pradesh,Indore,Urban,2023-11-01,1898,1363371,9.0
+BR0292,Indore - Semi-Urban 03,Central,Madhya Pradesh,Indore,Semi-Urban,2020-01-23,837,876400,0.6
+BR0293,Indore - Semi-Urban 04,Central,Madhya Pradesh,Indore,Semi-Urban,2023-11-04,1195,992336,7.0
+BR0294,Indore - Urban 05,Central,Madhya Pradesh,Indore,Urban,2014-11-21,1681,1333711,6.2
+BR0295,Indore - Urban 06,Central,Madhya Pradesh,Indore,Urban,2013-07-23,1374,1288881,2.7
+BR0296,Indore - Urban 07,Central,Madhya Pradesh,Indore,Urban,2024-04-10,1814,1049820,9.8
+BR0297,Bhopal - Urban 01,Central,Madhya Pradesh,Bhopal,Urban,2013-08-13,1130,1232601,5.4
+BR0298,Bhopal - Urban 02,Central,Madhya Pradesh,Bhopal,Urban,2018-05-06,1706,1201759,9.6
+BR0299,Bhopal - Semi-Urban 03,Central,Madhya Pradesh,Bhopal,Semi-Urban,2011-01-08,1301,976277,0.8
+BR0300,Bhopal - Urban 04,Central,Madhya Pradesh,Bhopal,Urban,2014-03-16,1399,1599989,2.4
+BR0301,Bhopal - Semi-Urban 05,Central,Madhya Pradesh,Bhopal,Semi-Urban,2011-09-06,918,821961,5.8
+BR0302,Bhopal - Urban 06,Central,Madhya Pradesh,Bhopal,Urban,2015-07-28,1370,1379200,2.7
+BR0303,Raipur - Semi-Urban 01,Central,Chhattisgarh,Raipur,Semi-Urban,2012-09-29,1357,825929,9.8
+BR0304,Raipur - Rural 02,Central,Chhattisgarh,Raipur,Rural,2011-06-07,856,485525,10.5
+BR0305,Raipur - Semi-Urban 03,Central,Chhattisgarh,Raipur,Semi-Urban,2015-04-28,1277,842143,6.6
+BR0306,Raipur - Rural 04,Central,Chhattisgarh,Raipur,Rural,2016-05-05,1077,467649,8.6
+BR0307,Raipur - Semi-Urban 05,Central,Chhattisgarh,Raipur,Semi-Urban,2017-09-20,1154,853978,10.1
+BR0308,Ranchi - Urban 01,Central,Jharkhand,Ranchi,Urban,2023-05-09,1994,1721376,2.3
+BR0309,Ranchi - Semi-Urban 02,Central,Jharkhand,Ranchi,Semi-Urban,2011-01-09,1126,775619,5.6
+BR0310,Ranchi - Urban 03,Central,Jharkhand,Ranchi,Urban,2023-07-17,1332,1544816,2.7
+BR0311,Ranchi - Urban 04,Central,Jharkhand,Ranchi,Urban,2012-12-04,2158,1609266,8.6
+BR0312,Ranchi - Rural 05,Central,Jharkhand,Ranchi,Rural,2024-04-04,899,471862,11.3
+BR0313,Jabalpur - Urban 01,Central,Madhya Pradesh,Jabalpur,Urban,2023-08-24,1950,1429779,10.8
+BR0314,Jabalpur - Rural 02,Central,Madhya Pradesh,Jabalpur,Rural,2021-10-07,947,300000,5.7
+BR0315,Jabalpur - Semi-Urban 03,Central,Madhya Pradesh,Jabalpur,Semi-Urban,2014-02-20,1216,919880,1.4
+BR0316,Jabalpur - Semi-Urban 04,Central,Madhya Pradesh,Jabalpur,Semi-Urban,2015-05-07,1035,735496,7.5

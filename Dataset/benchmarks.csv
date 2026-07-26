@@ -1,0 +1,21 @@
+metric_name,value,unit,source,notes
+gross_npl_pct,2.8,percent,RBI FY25,Industry avg for private banks
+casa_ratio_pct,35.0,percent,RBI FY25,Industry minimum healthy CASA
+net_interest_margin_pct,3.5,percent,Industry avg,NIM target for retail bank
+return_on_assets_pct,1.0,percent,RBI norm,Healthy bank RoA threshold
+cost_to_income_pct,55.0,percent,Industry avg,Below 50% = lean operation
+credit_card_npl_pct,4.5,percent,Industry avg,Card portfolio risk benchmark
+mortgage_npl_pct,1.2,percent,Industry avg,Secured low-risk product
+personal_loan_npl_pct,3.5,percent,Industry avg,Unsecured high-risk benchmark
+avg_products_per_customer,2.5,count,McKinsey Banking,Cross-sell benchmark
+hni_attrition_target_pct,3.0,percent,Internal,Acceptable HNI churn ceiling
+branch_break_even_aum_inr,500000000.0,INR,Internal,₹50 Cr AUM minimum viability
+npl_provisioning_coverage_pct,70.0,percent,RBI norm,Provision coverage target
+digital_txn_share_pct,65.0,percent,NPCI 2025,Digital channel adoption
+low_cost_deposit_target_pct,40.0,percent,Internal,CASA stretch target
+loan_growth_yoy_pct,12.0,percent,Industry avg,Healthy advance growth
+deposit_growth_yoy_pct,10.0,percent,Industry avg,Funding base growth target
+roa_metro_branch_pct,1.4,percent,Internal,Metro RoA expectation
+roa_rural_branch_pct,0.6,percent,Internal,Rural RoA realistic target
+opex_per_customer_inr,5500.0,INR,Internal,Cost-per-customer target
+avg_loan_ticket_personal_inr,300000.0,INR,Industry avg,Personal loan size benchmark
